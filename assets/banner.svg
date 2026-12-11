@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title"><title id="title">Jhonatha Gabriell Carneiro — Full Stack Developer</title><defs><linearGradient id="bg"><stop stop-color="#10182e"/><stop offset="1" stop-color="#23204b"/></linearGradient><linearGradient id="accent"><stop stop-color="#63b5ff"/><stop offset="1" stop-color="#bd9cff"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#b8b7ff" stroke-opacity=".12"/></pattern></defs><rect x="1" y="1" width="958" height="248" rx="20" fill="url(#bg)" stroke="#776bbb"/><rect x="654" y="29" width="278" height="192" rx="13" fill="url(#grid)"/><path d="M701 164h50l34-49h53l39-41m-129 99h76l34-35h45" fill="none" stroke="url(#accent)" stroke-opacity=".6" stroke-width="3"/><g fill="#b8a5ff"><circle cx="701" cy="164" r="5"/><circle cx="877" cy="74" r="5"/><circle cx="903" cy="138" r="5"/></g><rect x="48" y="68" width="76" height="4" rx="2" fill="url(#accent)"/><text x="48" y="131" font-family="system-ui,Segoe UI,sans-serif" font-weight="740" font-size="44" fill="#f6f7ff">Jhonatha Gabriell Carneiro</text><text x="50" y="181" font-family="system-ui,Segoe UI,sans-serif" font-weight="550" font-size="31" fill="#bfd4ff">Full Stack Developer</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+  <title id="title">Jhonatha Gabriell Carneiro — Full Stack Developer</title>
+  <desc id="desc">Blue and violet line art showing connected code and data nodes on a dark background.</desc>
+  <defs>
+    <linearGradient id="background"><stop stop-color="#10182d"/><stop offset="1" stop-color="#242048"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#75c2ff"/><stop offset="1" stop-color="#bc9eff"/></linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#aab8f7" opacity=".23"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="268" rx="22" fill="url(#background)" stroke="#8274c4"/>
+  <rect x="662" y="32" width="257" height="206" rx="16" fill="url(#grid)"/>
+  <path d="M695 90h35l24 24h41m-100 78h35l24-24h41m68-54h22l22-22m-44 76h22l22 22" fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+  <g fill="#a6b6fb"><circle cx="695" cy="90" r="4"/><circle cx="695" cy="192" r="4"/><circle cx="907" cy="92" r="4"/><circle cx="907" cy="190" r="4"/></g>
+  <rect x="772" y="96" width="106" height="90" rx="14" fill="#171d36" stroke="url(#accent)" stroke-width="2.5"/>
+  <path d="m806 126-15 15 15 15m39-30 15 15-15 15m-13-35-15 40" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="47" y="70" width="82" height="4" rx="2" fill="url(#accent)"/>
+  <text x="46" y="137" font-family="system-ui,Segoe UI,sans-serif" font-size="48" font-weight="750" fill="#f7f8ff">Jhonatha Gabriell Carneiro</text>
+  <text x="48" y="194" font-family="system-ui,Segoe UI,sans-serif" font-size="31" font-weight="550" fill="#c7d6ff">Full Stack Developer</text>
+</svg>
