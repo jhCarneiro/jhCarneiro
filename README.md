@@ -2,39 +2,74 @@
 
 # Jhonatha Gabriell Carneiro
 
-Full stack developer based in Brazil. At **Deloitte**, my work covered software development, requirements analysis and process automation. I am pursuing postgraduate studies in **Full Stack Development at FIAP**, with projects focused on REST APIs, relational data and browser interfaces.
+Full stack developer based in Brazil. I am pursuing postgraduate studies in **Full Stack Development at FIAP**. My portfolio focuses on REST APIs, relational databases and web applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-245A9C?style=flat-square)](https://www.linkedin.com/in/jhonathagabriell/) [![GitHub activity](https://img.shields.io/badge/GitHub_activity-413466?style=flat-square&logo=github&logoColor=white)](https://github.com/jhCarneiro#js-contribution-activity-description)
+
+## Professional experience
+
+### Deloitte · 3 years of technology experience
+
+Worked on software development, requirements analysis and process automation for business teams, including tax operations.
+
+- **12–24 hours → 2–3 hours** · Reduced report processing time through automation.
+- **30–100 requests per batch** · Processed requests in batches as part of operational workflows.
 
 ## Selected projects
 
 ### [QuimiPort](https://github.com/jhCarneiro/quimiport)
 
 **FIAP Tech Challenge · In active development**  
-A TypeScript REST API for tracking port cargo, documents and inspections. The repository shows PostgreSQL persistence, lifecycle rules and automated tests.
+REST API for tracking port cargo, documentation, inspections and lifecycle transitions.  
+`TypeScript` · `Fastify` · `PostgreSQL` · `Prisma` · `Docker`  
+[Project overview and API examples](https://github.com/jhCarneiro/quimiport#readme)
 
 ### [ProjetoPessoal](https://github.com/jhCarneiro/ProjetoPessoal)
 
 **Academic full stack prototype**  
-An Express web application with browser pages and SQL-backed account flows. The README includes a layered architecture diagram and local setup instructions.
+Web application with browser pages and SQL-backed registration and sign-in.  
+`Node.js` · `Express` · `MySQL`  
+[Architecture and local setup](https://github.com/jhCarneiro/ProjetoPessoal#readme)
 
 ### [Cruzadinha](https://github.com/jhCarneiro/Cruzadinha)
 
 **Academic frontend project**  
-A browser-based crossword for practicing computer architecture vocabulary, built with HTML, CSS and JavaScript.
+Portuguese-language crossword with interactive clues and answer feedback.  
+`HTML` · `CSS` · `JavaScript`  
+[How to run and play](https://github.com/jhCarneiro/Cruzadinha#readme)
 
 ## Technical skills
 
-**Backend and APIs**  
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-245A9C?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-235447?style=flat-square&logo=nodedotjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-382D58?style=flat-square&logo=fastify&logoColor=white) ![Express](https://img.shields.io/badge/Express-382D58?style=flat-square&logo=express&logoColor=white)  
-C#, ASP.NET Core, Entity Framework Core and REST APIs
+### Languages
 
-**Frontend**  
-![JavaScript](https://img.shields.io/badge/JavaScript-584908?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-245A9C?style=flat-square&logo=react&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-853819?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-3D3583?style=flat-square&logo=css&logoColor=white)
+![C#, Python, Java, JavaScript and TypeScript](https://skillicons.dev/icons?i=cs,python,java,js,ts&theme=dark)  
+C# · Python · Java · JavaScript · TypeScript · SQL
 
-**Data, testing and tooling**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2D527C?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-433475?style=flat-square&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-205F9C?style=flat-square&logo=docker&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-38523D?style=flat-square&logo=vitest&logoColor=white) ![Git](https://img.shields.io/badge/Git-834437?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-245A9C?style=flat-square&logo=githubactions&logoColor=white)  
-SQL, Docker Compose and Swagger/OpenAPI
+### Backend
+
+![.NET, Node.js and Express](https://skillicons.dev/icons?i=dotnet,nodejs,express&theme=dark) ![Fastify](https://img.shields.io/badge/Fastify-382D58?style=flat-square&logo=fastify&logoColor=white)  
+ASP.NET Core · Entity Framework Core · Node.js · Express · Fastify · REST APIs
+
+### Frontend
+
+![React, HTML and CSS](https://skillicons.dev/icons?i=react,html,css&theme=dark)  
+React · HTML · CSS
+
+### Databases
+
+![PostgreSQL, MySQL and Prisma](https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark)  
+![SQL Server](https://img.shields.io/badge/SQL%20Server-334A76?style=flat-square) ![Oracle Database](https://img.shields.io/badge/Oracle%20Database-573C80?style=flat-square&logo=oracle&logoColor=white)  
+PostgreSQL · MySQL · SQL Server · Oracle Database · Prisma ORM
+
+### DevOps and tooling
+
+![Docker, Git and GitHub Actions](https://skillicons.dev/icons?i=docker,git,githubactions&theme=dark)  
+Docker · Docker Compose · Git · GitHub Actions
+
+### Testing and API documentation
+
+![Vitest](https://skillicons.dev/icons?i=vitest&theme=dark) ![Swagger](https://img.shields.io/badge/Swagger-38523D?style=flat-square&logo=swagger&logoColor=white)  
+Vitest · Swagger/OpenAPI
 
 ## GitHub activity
 
