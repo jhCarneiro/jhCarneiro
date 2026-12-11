@@ -2,11 +2,11 @@
 
 # Jhonatha Gabriell Carneiro
 
-Full stack developer based in Brazil, with professional experience at **Deloitte** and postgraduate studies in **Full Stack Development at FIAP**. My portfolio focuses on REST APIs, relational data and browser interfaces.
+I am a full stack developer based in Brazil, with experience at **Deloitte** in software development, requirements analysis and process automation. I am pursuing postgraduate studies in **Full Stack Development at FIAP**. My projects focus on REST APIs, relational data and browser interfaces.
 
 ## Selected projects
 
-- **[QuimiPort](https://github.com/jhCarneiro/quimiport)** · Completed FIAP Tech Challenge. A TypeScript API for tracking chemical cargo, documents, inspections and status transitions, with PostgreSQL persistence and automated tests.
+- **[QuimiPort](https://github.com/jhCarneiro/quimiport)** · FIAP Tech Challenge in active development. A TypeScript API for tracking chemical cargo, documents, inspections and status transitions, with PostgreSQL persistence and automated tests.
 - **[ProjetoPessoal](https://github.com/jhCarneiro/ProjetoPessoal)** · Academic web prototype with an Express server, browser pages and SQL-backed account flows.
 - **[Cruzadinha](https://github.com/jhCarneiro/Cruzadinha)** · Browser-based crossword for learning computer architecture vocabulary.
 
@@ -21,4 +21,4 @@ Full stack developer based in Brazil, with professional experience at **Deloitte
 
 ## GitHub and contact
 
-[GitHub activity](https://github.com/jhCarneiro?tab=overview#js-contribution-activity-description) · [Public repositories](https://github.com/jhCarneiro?tab=repositories) · [Professional inquiries via GitHub](https://github.com/jhCarneiro)
+[GitHub activity](https://github.com/jhCarneiro?tab=overview#js-contribution-activity-description) · [Public repositories](https://github.com/jhCarneiro?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/jhonathagabriell/)
