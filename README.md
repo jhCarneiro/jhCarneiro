@@ -71,6 +71,10 @@ Docker · Docker Compose · Git · GitHub Actions
 ![Vitest](https://skillicons.dev/icons?i=vitest&theme=dark) ![Swagger](https://img.shields.io/badge/Swagger-38523D?style=flat-square&logo=swagger&logoColor=white)  
 Vitest · Swagger/OpenAPI
 
+### Repository language breakdown
+
+GitHub reports **99.7% TypeScript** for QuimiPort, **68.6% HTML** for ProjetoPessoal and **93.9% HTML** for Cruzadinha. These figures describe the bytes GitHub classifies in each repository. Cruzadinha includes JavaScript inside its HTML file.
+
 ## GitHub activity
 
 [Public repositories](https://github.com/jhCarneiro?tab=repositories) · [Live contribution graph](https://github.com/jhCarneiro#js-contribution-activity-description)
